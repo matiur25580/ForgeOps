@@ -2,7 +2,7 @@
 
 ## Purpose
 
-ForgeOps inspections use reusable, version-snapshotted checklist templates to record repeatable safety, condition, compliance, environmental and quality checks against assets. Completed inspections are immutable historical records; editing a template later does not rewrite prior inspection evidence.
+InfraVanta inspections use reusable, version-snapshotted checklist templates to record repeatable safety, condition, compliance, environmental and quality checks against assets. Completed inspections are immutable historical records; editing a template later does not rewrite prior inspection evidence.
 
 ## Checklist templates
 
