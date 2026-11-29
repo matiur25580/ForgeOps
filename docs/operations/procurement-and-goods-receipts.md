@@ -1,6 +1,6 @@
 # Procurement and purchase management
 
-ForgeOps connects replenishment requests to vendor orders and facility stock receipts.
+InfraVanta connects replenishment requests to vendor orders and facility stock receipts.
 
 ## Lifecycle
 
