@@ -1,8 +1,8 @@
-# ForgeOps System Design
+# InfraVanta System Design
 
 ## 1. Architecture decision
 
-ForgeOps starts as a **modular monolith** with a separately deployed Angular web client and Express API. Domain modules have explicit boundaries and communicate through application services and domain events. This avoids the operational overhead of premature microservices while keeping future extraction possible.
+InfraVanta starts as a **modular monolith** with a separately deployed Angular web client and Express API. Domain modules have explicit boundaries and communicate through application services and domain events. This avoids the operational overhead of premature microservices while keeping future extraction possible.
 
 ## 2. Logical components
 
