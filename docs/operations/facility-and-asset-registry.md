@@ -1,6 +1,6 @@
 # Facility and asset registry API
 
-This module introduces the first operational domain for ForgeOps. Facilities are tenant-owned boundaries; assets belong to one facility and carry a tenant-scoped asset tag.
+This module introduces the first operational domain for InfraVanta. Facilities are tenant-owned boundaries; assets belong to one facility and carry a tenant-scoped asset tag.
 
 ## Authentication and authorization
 
