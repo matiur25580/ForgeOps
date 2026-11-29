@@ -23,7 +23,7 @@ On Windows PowerShell, use `Copy-Item .env.example .env` instead of `cp`.
 docker compose up -d mongodb
 ```
 
-The local database is exposed at `mongodb://localhost:27017/forgeops`.
+The local database is exposed at `mongodb://localhost:27017/infravanta`.
 
 ## 3. Start the API
 
