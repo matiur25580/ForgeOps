@@ -1,6 +1,6 @@
 # Authentication integration tests
 
-ForgeOps includes HTTP-level authentication integration tests backed by an isolated,
+InfraVanta includes HTTP-level authentication integration tests backed by an isolated,
 ephemeral MongoDB instance from `mongodb-memory-server`. The suite imports the
 Express application directly and binds it to an ephemeral localhost port; it does
 not start the production server or connect to a developer's configured database.
