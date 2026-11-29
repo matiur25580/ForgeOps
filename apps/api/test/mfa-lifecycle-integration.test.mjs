@@ -364,7 +364,7 @@ test('MFA lifecycle enforces setup expiry, TOTP replay protection, recovery rota
   assert.equal(replayedRefreshBody.error.code,'REFRESH_TOKEN_INVALID');
   const clearedReplayCookie=replayedRefresh.headers.get('set-cookie')??'';
   assert.match(clearedReplayCookie,/forgeops_refresh=;/);
-  assert.match(clearedReplayCookie,/Max-Age=0/i);
+  assert.match(clearedReplayCookie,/Expires=Thu, 01 Jan 1970/i);
   const revokedReuseSession=await RefreshSession.findById(reuseSession._id);
   assert.ok(revokedReuseSession.revokedAt);
 
@@ -443,7 +443,7 @@ test('MFA lifecycle enforces setup expiry, TOTP replay protection, recovery rota
   assert.equal(mismatchedTenantRefresh.status,401);
   assert.equal(mismatchedTenantBody.error.code,'ACCOUNT_UNAVAILABLE');
   assert.equal(mismatchedTenantBody.data,undefined);
-  assert.match(mismatchedTenantRefresh.headers.get('set-cookie')??'',/Max-Age=0/i);
+  assert.match(mismatchedTenantRefresh.headers.get('set-cookie')??'',/Expires=Thu, 01 Jan 1970/i);
   const revokedMismatchedTenantSession=await RefreshSession.findById(mismatchedTenantSession._id);
   assert.ok(revokedMismatchedTenantSession.revokedAt);
 
@@ -465,7 +465,7 @@ test('MFA lifecycle enforces setup expiry, TOTP replay protection, recovery rota
   assert.equal(suspendedTenantRefresh.status,401);
   assert.equal(suspendedTenantBody.error.code,'ACCOUNT_UNAVAILABLE');
   assert.equal(suspendedTenantBody.data,undefined);
-  assert.match(suspendedTenantRefresh.headers.get('set-cookie')??'',/Max-Age=0/i);
+  assert.match(suspendedTenantRefresh.headers.get('set-cookie')??'',/Expires=Thu, 01 Jan 1970/i);
   const revokedSuspendedTenantSession=await RefreshSession.findById(suspendedTenantSession._id);
   assert.ok(revokedSuspendedTenantSession.revokedAt);
   await Tenant.updateOne({_id:inactiveUser.tenantId},{$set:{status:'active'}});
@@ -518,7 +518,7 @@ test('MFA lifecycle enforces setup expiry, TOTP replay protection, recovery rota
   const clearedLogoutCookie=logoutResponse.headers.get('set-cookie')??'';
   assert.match(clearedLogoutCookie,/forgeops_refresh=;/);
   assert.match(clearedLogoutCookie,/Path=\/api\/v1\/auth/i);
-  assert.match(clearedLogoutCookie,/Max-Age=0/i);
+  assert.match(clearedLogoutCookie,/Expires=Thu, 01 Jan 1970/i);
   assert.match(clearedLogoutCookie,/HttpOnly/i);
   assert.match(clearedLogoutCookie,/SameSite=Lax/i);
   const revokedLogoutSession=await RefreshSession.findById(logoutSession._id);
@@ -540,7 +540,7 @@ test('MFA lifecycle enforces setup expiry, TOTP replay protection, recovery rota
   const clearedMissingCookie=logoutWithoutCookie.headers.get('set-cookie')??'';
   assert.match(clearedMissingCookie,/forgeops_refresh=;/);
   assert.match(clearedMissingCookie,/Path=\/api\/v1\/auth/i);
-  assert.match(clearedMissingCookie,/Max-Age=0/i);
+  assert.match(clearedMissingCookie,/Expires=Thu, 01 Jan 1970/i);
 
   const missingRefreshCookieResponse=await fetch(url+'/api/v1/auth/refresh',{
     method:'POST'
