@@ -2,7 +2,7 @@
 
 ## Overview
 
-ForgeOps evaluates each persisted telemetry reading against the tenant's configured metric rule. If no tenant rule exists, the API uses documented baseline thresholds. The evaluator opens an alert when a reading crosses a warning or critical boundary and refreshes an existing open/acknowledged alert for the same asset and metric rather than creating a new alert for every sample.
+InfraVanta evaluates each persisted telemetry reading against the tenant's configured metric rule. If no tenant rule exists, the API uses documented baseline thresholds. The evaluator opens an alert when a reading crosses a warning or critical boundary and refreshes an existing open/acknowledged alert for the same asset and metric rather than creating a new alert for every sample.
 
 This is threshold-based condition monitoring, not a trained predictive model. Simulated telemetry remains labelled `simulator`.
 
