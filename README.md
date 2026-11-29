@@ -5,7 +5,7 @@
 
 **One operational workspace for the assets, people, maintenance and decisions that keep critical facilities running.**
 
-[![CI](https://github.com/matiur25580/ForgeOps/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/matiur25580/ForgeOps/actions/workflows/ci.yml)
+[![CI](https://github.com/matiur25580/InfraVanta/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/matiur25580/InfraVanta/actions/workflows/ci.yml)
 ![MEAN Stack](https://img.shields.io/badge/Stack-MEAN-147D64)
 ![TypeScript](https://img.shields.io/badge/Language-TypeScript-3178C6)
 ![License](https://img.shields.io/badge/License-Not%20specified-lightgrey)
