@@ -2,7 +2,7 @@
 
 ## Capabilities
 
-ForgeOps supports optional email delivery for operational notifications. In-app notifications remain the primary inbox and continue working without SMTP credentials.
+InfraVanta supports optional email delivery for operational notifications. In-app notifications remain the primary inbox and continue working without SMTP credentials.
 
 ### User preferences
 
