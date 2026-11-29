@@ -1,6 +1,6 @@
 # Authentication regression tests
 
-ForgeOps keeps a small, fast API security test suite that runs in CI before type-checking and builds.
+InfraVanta keeps a small, fast API security test suite that runs in CI before type-checking and builds.
 
 ## Run locally
 
