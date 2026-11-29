@@ -1,6 +1,6 @@
 # Enterprise reporting and export centre
 
-ForgeOps provides authenticated CSV exports for four operational registers:
+InfraVanta provides authenticated CSV exports for four operational registers:
 
 - **Work orders** — status, priority, facility/asset references, assignment, dates and recorded maintenance costs.
 - **Downtime** — cause, resolution, verification status and actor references.
