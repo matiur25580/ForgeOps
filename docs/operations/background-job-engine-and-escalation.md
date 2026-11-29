@@ -2,7 +2,7 @@
 
 ## Architecture
 
-ForgeOps uses MongoDB as a durable job store in this release. A worker process polls for due work and claims one job atomically using `findOneAndUpdate`. Each job has a tenant, type, deduplication key, attempt counter, availability timestamp and expiring worker lease.
+InfraVanta uses MongoDB as a durable job store in this release. A worker process polls for due work and claims one job atomically using `findOneAndUpdate`. Each job has a tenant, type, deduplication key, attempt counter, availability timestamp and expiring worker lease.
 
 ## Scheduled operations scans
 
@@ -34,8 +34,8 @@ npm run dev:worker
 Production worker command after building:
 
 ```bash
-npm run build --workspace @forgeops/api
-npm run start:worker --workspace @forgeops/api
+npm run build --workspace @infravanta/api
+npm run start:worker --workspace @infravanta/api
 ```
 
 Deploy the API as a web service and this worker command as a separate long-running background worker. Both must share the same MongoDB database and application secrets. Do not deploy two worker processes with different databases.
