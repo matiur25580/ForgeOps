@@ -1,4 +1,4 @@
-# ForgeOps MVP Scope
+# InfraVanta MVP Scope
 
 ## Goal
 
