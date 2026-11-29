@@ -1,11 +1,11 @@
 <div align="center">
 
-# ForgeOps
+# InfraVanta
 ### Enterprise Asset Lifecycle & Operations Intelligence Platform
 
 **One operational workspace for the assets, people, maintenance and decisions that keep critical facilities running.**
 
-[![CI](https://github.com/matiur25580/ForgeOps-Enterprise-Asset-Lifecycle-Predictive-Maintenance-Platform/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/matiur25580/ForgeOps-Enterprise-Asset-Lifecycle-Predictive-Maintenance-Platform/actions/workflows/ci.yml)
+[![CI](https://github.com/matiur25580/ForgeOps/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/matiur25580/ForgeOps/actions/workflows/ci.yml)
 ![MEAN Stack](https://img.shields.io/badge/Stack-MEAN-147D64)
 ![TypeScript](https://img.shields.io/badge/Language-TypeScript-3178C6)
 ![License](https://img.shields.io/badge/License-Not%20specified-lightgrey)
@@ -18,7 +18,7 @@
 
 ## The product
 
-ForgeOps is a multi-tenant asset lifecycle and industrial operations platform for organizations that depend on reliable physical infrastructure: manufacturers, utilities, hospitals, data centres, airports, warehouses and facilities operators.
+InfraVanta is a multi-tenant asset lifecycle and industrial operations platform for organizations that depend on reliable physical infrastructure: manufacturers, utilities, hospitals, data centres, airports, warehouses and facilities operators.
 
 It connects the operational lifecycle in one place:
 
@@ -88,71 +88,71 @@ The platform is being built as a realistic enterprise product, not a collection 
 
 ## Dashboard gallery
 
-The following twelve dashboard illustrations show the intended ForgeOps enterprise experience across its operational domains. Each view is a **UI concept preview with fictional, illustrative data**; it is not a screenshot of a live customer deployment, and figures shown are not production measurements.
+The following twelve dashboard illustrations show the intended InfraVanta enterprise experience across its operational domains. Each view is a **UI concept preview with fictional, illustrative data**; it is not a screenshot of a live customer deployment, and figures shown are not production measurements.
 
 ### 01 · Executive operations overview
 A leadership snapshot of asset availability, open work, at-risk equipment and the latest operational activity.
 
-![ForgeOps executive operations overview dashboard](docs/images/dashboards/01-executive-overview.svg)
+![InfraVanta executive operations overview dashboard](docs/images/dashboards/01-executive-overview.svg)
 
 ### 02 · Enterprise asset registry
 A searchable asset portfolio with lifecycle state, criticality, warranty exposure and facility context.
 
-![ForgeOps asset registry dashboard](docs/images/dashboards/02-asset-registry.svg)
+![InfraVanta asset registry dashboard](docs/images/dashboards/02-asset-registry.svg)
 
 ### 03 · Maintenance command centre
 A maintenance execution view for work-order ownership, priority, overdue workload and preventive maintenance compliance.
 
-![ForgeOps maintenance command centre dashboard](docs/images/dashboards/03-maintenance-command.svg)
+![InfraVanta maintenance command centre dashboard](docs/images/dashboards/03-maintenance-command.svg)
 
 ### 04 · Facility operations portfolio
 A multi-site comparison of facility readiness, availability, scheduled operating hours and unresolved work.
 
-![ForgeOps facility operations dashboard](docs/images/dashboards/04-facility-operations.svg)
+![InfraVanta facility operations dashboard](docs/images/dashboards/04-facility-operations.svg)
 
 ### 05 · Spare parts and MRO inventory
 A stock-control workspace for part availability, low-stock exposure and traceable inventory movements.
 
-![ForgeOps inventory and MRO dashboard](docs/images/dashboards/05-inventory-mro.svg)
+![InfraVanta inventory and MRO dashboard](docs/images/dashboards/05-inventory-mro.svg)
 
 ### 06 · Procurement and vendor intelligence
 A supplier and procurement view spanning requisitions, purchase orders, delivery performance and contract renewals.
 
-![ForgeOps procurement and vendor dashboard](docs/images/dashboards/06-procurement-vendors.svg)
+![InfraVanta procurement and vendor dashboard](docs/images/dashboards/06-procurement-vendors.svg)
 
 ### 07 · Telemetry and asset health
 An equipment-health view using simulated telemetry, configurable thresholds and transparent heuristic indicators.
 
-![ForgeOps telemetry and asset health dashboard](docs/images/dashboards/07-telemetry-health.svg)
+![InfraVanta telemetry and asset health dashboard](docs/images/dashboards/07-telemetry-health.svg)
 
 ### 08 · Alert response and escalation
 A prioritised alert console for acknowledgement, ownership, resolution and corrective work-order follow-through.
 
-![ForgeOps alert response dashboard](docs/images/dashboards/08-alert-response.svg)
+![InfraVanta alert response dashboard](docs/images/dashboards/08-alert-response.svg)
 
 ### 09 · Inspections and compliance
 A compliance workspace for recurring inspections, checklist outcomes, findings and independent manager review.
 
-![ForgeOps inspections and compliance dashboard](docs/images/dashboards/09-inspections-compliance.svg)
+![InfraVanta inspections and compliance dashboard](docs/images/dashboards/09-inspections-compliance.svg)
 
 ### 10 · Verified downtime and availability
 An availability view grounded in verified downtime events and each asset's configured operating schedule.
 
-![ForgeOps downtime and availability dashboard](docs/images/dashboards/10-downtime-availability.svg)
+![InfraVanta downtime and availability dashboard](docs/images/dashboards/10-downtime-availability.svg)
 
 ### 11 · Asset financial intelligence
 A lifecycle finance view covering straight-line book depreciation, warranty exposure and currency-aware total cost of ownership.
 
-![ForgeOps asset financial intelligence dashboard](docs/images/dashboards/11-financial-intelligence.svg)
+![InfraVanta asset financial intelligence dashboard](docs/images/dashboards/11-financial-intelligence.svg)
 
 ### 12 · Notifications and reporting workspace
 A user-focused operations inbox with delivery preferences, email audit status and export-ready reporting.
 
-![ForgeOps notifications and reporting dashboard](docs/images/dashboards/12-notifications-reporting.svg)
+![InfraVanta notifications and reporting dashboard](docs/images/dashboards/12-notifications-reporting.svg)
 
 ## Architecture
 
-ForgeOps uses a **modular monolith** for the HTTP API, with a separately deployable background worker. This keeps domain boundaries explicit without introducing premature microservice complexity.
+InfraVanta uses a **modular monolith** for the HTTP API, with a separately deployable background worker. This keeps domain boundaries explicit without introducing premature microservice complexity.
 
 ```text
 Angular Web Application
@@ -246,7 +246,7 @@ Set a unique `AUTH_ACCESS_TOKEN_SECRET` of at least 32 characters in `.env`. The
 docker compose up -d mongodb
 ```
 
-The Compose service exposes MongoDB at `mongodb://localhost:27017/forgeops`.
+The Compose service exposes MongoDB at `mongodb://localhost:27017/infravanta`.
 
 ### 3. Start the API and Angular app
 
@@ -291,7 +291,7 @@ CI runs dependency installation, API tests (including MongoDB integration tests)
 
 ## Important engineering boundaries
 
-ForgeOps deliberately distinguishes implemented functionality from future integrations:
+InfraVanta deliberately distinguishes implemented functionality from future integrations:
 
 - **Predictive maintenance:** current asset-health scoring is a transparent threshold heuristic over simulated telemetry. It is not a trained predictive ML model and does not claim validated failure forecasts.
 - **Telemetry:** simulated sensor data is available; production industrial protocol/device ingestion is not yet included.
@@ -348,4 +348,4 @@ ForgeOps deliberately distinguishes implemented functionality from future integr
 
 **Operational truth over decorative metrics. Secure defaults over shortcuts. Explainable intelligence over black-box claims. Durable workflows over fragile request handlers.**
 
-ForgeOps is an evolving engineering portfolio project. Feature status is documented honestly, and illustrative demo content is clearly distinguished from live operational data.
+InfraVanta is an evolving engineering portfolio project. Feature status is documented honestly, and illustrative demo content is clearly distinguished from live operational data.
