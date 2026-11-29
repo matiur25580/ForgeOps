@@ -1,6 +1,6 @@
 # Maintenance operations API
 
-ForgeOps maintenance endpoints are mounted under `/api/v1/maintenance`. All endpoints require a verified bearer access token. Tenant identity comes from the token; request-supplied tenant IDs are never accepted.
+InfraVanta maintenance endpoints are mounted under `/api/v1/maintenance`. All endpoints require a verified bearer access token. Tenant identity comes from the token; request-supplied tenant IDs are never accepted.
 
 ## Work orders
 
